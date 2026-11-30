@@ -1,0 +1,2 @@
+ALTER TABLE "Profile"
+ADD COLUMN "availability" "Availability" NOT NULL DEFAULT 'OPEN_TO_COLLABORATION';

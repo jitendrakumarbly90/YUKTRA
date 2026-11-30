@@ -57,6 +57,7 @@ model Profile {
   userId    String   @unique
   bio       String?
   avatarUrl String?
+  availability Availability @default(OPEN_TO_COLLABORATION)
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
