@@ -33,6 +33,7 @@ Stores user profile details.
 - userId (Foreign Key)
 - bio
 - avatarUrl
+- availability
 - createdAt
 - updatedAt
 
@@ -113,3 +114,20 @@ Unique constraints prevent duplicate emails, skill names, and repeated user-proj
 ## 7. Conclusion
 
 The YUKTRA database is designed using PostgreSQL and Prisma. It provides a structured way to store users, skills, projects, team members, and applications. It helps maintain relationships and data consistency.
+
+## 8. Database Contribution
+
+**Contributor:** Jitendra Kumar
+
+**Role:** Database Developer
+
+### Responsibilities
+- Database Design
+- Prisma Schema and Models
+- Entity Relationship (ER) Diagram
+- Primary Keys and Foreign Keys
+- Database Relationships and Constraints
+- PostgreSQL Database Setup
+- Prisma Migrations
+- Seed Data
+- Database Documentation
